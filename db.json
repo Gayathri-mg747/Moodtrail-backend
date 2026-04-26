@@ -1,0 +1,188 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gmail.com",
+      "password": "123456"
+    },
+    {
+      "email": "mggayathri747@gmail.com",
+      "password": "12345",
+      "id": "0aVtX9HKj9o"
+    },
+    {
+      "name": "Gayathri MG",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "id": "2_avd7iTM7o"
+    },
+    {
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "id": "psdPaMJLdBE"
+    },
+    {
+      "name": "Gayathri Mg",
+      "email": "mggayathri747@gmail.com",
+      "password": "1234",
+      "id": "Y4Vm0rReXmo"
+    },
+    {
+      "name": "Gayathri Mg",
+      "email": "mggayathri747@gmail.com",
+      "password": "1234",
+      "id": "5aCoocMhX0I"
+    },
+    {
+      "name": "Gayathri Mg",
+      "email": "mggayathri747@gmail.com",
+      "password": "123",
+      "id": "EMCNfwxwCq4"
+    },
+    {
+      "name": "amal",
+      "email": "amal@gamil.com",
+      "password": "145",
+      "id": "DpaN0_MWRc8"
+    },
+    {
+      "name": "lakshmi",
+      "email": "lakshmi@gmail.com",
+      "password": "987",
+      "id": "o-gmRQvETg4"
+    },
+    {
+      "name": "Gayathri Mg",
+      "email": "gayathri@gmail.com",
+      "password": "951",
+      "id": "NmSvRN_08zU"
+    },
+    {
+      "name": "gayathri",
+      "email": "gayathri@gmail.com",
+      "password": "123",
+      "id": "z02l9mZ"
+    },
+    {
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "id": "0STKsRH"
+    }
+  ],
+  "memories": [
+    {
+      "id": "1",
+      "title": "College Day",
+      "description": "Best day with friends",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.CMP88bzSZD94VqtGviEk4wHaEJ?pid=Api&P=0&h=180",
+      "mood": "Happy",
+      "date": "2026-04-21"
+    },
+    {
+      "id": "2",
+      "title": "Rainy Evening",
+      "description": "Walking alone in rain, peaceful but emotional",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.JH5clu3aQZoOCzc30BhTXgHaHa?pid=Api&P=0&h=180",
+      "mood": "Sad",
+      "date": "2026-04-20"
+    },
+    {
+      "id": "3",
+      "title": "Exam Day",
+      "description": "Very stressful day",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.oHKZGBhGyHQC3o6BgfGV4wHaEK?pid=Api&P=0&h=180",
+      "mood": "Sad",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "4",
+      "title": "Trip with Friends",
+      "description": "Amazing hill station trip",
+      "image": "https://img.freepik.com/premium-photo/group-friends-hike-trail-up-mountain-camp-nature-landscape-extreme-adventure-holiday-team-people-explore-earth-together-hiking-trip-mountains-hill-while-vacation_590464-86160.jpg?w=2000",
+      "mood": "Excited",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "5",
+      "title": "Argument Day",
+      "description": "Had a fight with a friend",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd4AnyGWtrEV7G1eBJFNoQz41T9His4UXn5Q&s",
+      "mood": "Angry",
+      "date": "2026-04-05"
+    },
+    {
+      "id": "6",
+      "title": "Birthday Celebration",
+      "description": "Surprise party from friends",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/071/882/082/small/friends-celebrating-a-surprise-birthday-party-photo.jpg",
+      "mood": "Happy",
+      "date": "2026-03-30"
+    },
+    {
+      "id": "7",
+      "title": "Missed Bus",
+      "description": "Got very frustrated missing the bus",
+      "image": "https://t4.ftcdn.net/jpg/05/96/03/91/360_F_596039176_HUVAmMA00UInG9EvkcHjy4FRJScHJesw.jpg",
+      "mood": "Angry",
+      "date": "2026-04-02"
+    },
+    {
+      "id": "8",
+      "title": "First Internship",
+      "description": "Got selected for my first internship 🎉",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVa814WYmmXl_e_yOHTi97yc_crNRSxdkC8Q&s",
+      "mood": "Excited",
+      "date": "2026-03-30"
+    },
+    {
+      "id": "9",
+      "title": "Family Dinner",
+      "description": "Had a happy dinner with family",
+      "image": "https://img.freepik.com/free-photo/toast-many-upcoming-family-dinners_637285-12559.jpg?semt=ais_hybrid&w=740&q=80",
+      "mood": "Happy",
+      "date": "2026-03-25"
+    },
+    {
+      "id": "10",
+      "title": "Lost Phone",
+      "description": "Very sad losing my phone",
+      "image": "https://www.shutterstock.com/image-photo/elegant-young-woman-looking-her-600w-2696398171.jpg",
+      "mood": "Sad",
+      "date": "2026-03-20"
+    },
+    {
+      "id": "11",
+      "title": "Traffic Jam",
+      "description": "Got stuck for hours 😡",
+      "image": "https://wp.scoopwhoop.com/wp-content/uploads/2015/08/jam.jpg",
+      "mood": "Angry",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "12",
+      "title": "Concert Night",
+      "description": "Amazing music and vibes 🎶",
+      "image": "https://www.shutterstock.com/image-photo/rock-concert-crowd-front-stage-260nw-2437627317.jpg",
+      "mood": "Excited",
+      "date": "2026-03-15"
+    },
+    {
+      "title": "Lonely Day",
+      "description": "Feeling low",
+      "image": "https://www.shutterstock.com/image-photo/silhouette-woman-sitting-table-front-260nw-2555174473.jpg",
+      "mood": "Sad",
+      "date": "2026-03-08",
+      "id": "e2RXPx_g_QA"
+    },
+    {
+      "title": "Power Cut",
+      "description": "No electricity whole day",
+      "image": "https://media.istockphoto.com/id/2214188865/photo/children-draw-during-a-power-outage.jpg?s=612x612&w=0&k=20&c=AgrIQnPO7_F13TWrR1hRF7yArpTLp0q6uoA91hxW-yk=",
+      "mood": "Angry",
+      "date": "2026-02-22",
+      "id": "HeHiTaQzTas"
+    }
+  ]
+}
